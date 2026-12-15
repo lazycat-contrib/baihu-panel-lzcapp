@@ -9,8 +9,8 @@ application:
 services:
   baihu:
     #  ghcr.io/engigu/baihu:0.0.21
-    # upstream: ghcr.io/engigu/baihu:1.7.0
-    image: registry.lazycat.cloud/czyt/engigu/baihu:5504e31b8315e10f
+    # upstream: ghcr.io/engigu/baihu:1.8.0
+    image: registry.lazycat.cloud/czyt/engigu/baihu:6dae2e5f98dad96d
     environment:
       - TZ=Asia/Shanghai
       - BH_SERVER_PORT=8052
